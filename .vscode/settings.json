@@ -1,0 +1,4 @@
+{
+    "dotnet.defaultSolution": "ExpenseTracker.sln",
+    "livePreview.defaultPreviewPath": "/Frontend/index.html"
+}
